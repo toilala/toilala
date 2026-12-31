@@ -9,6 +9,8 @@ i make apps, websites, and small tools. mostly things i want to use myself.
 
 [linkcheck](https://github.com/toilala/linkcheck) is a small java service i wrote: you give it a list of links, a pool of threads checks them, and the ones that fail retry on their own. the react page just watches the queue.
 
+[sudoku](https://github.com/toilala/sudoku) is a sudoku you can play in the browser. java generates the puzzles, solves them and gives hints you can check by hand, and react draws the board.
+
 <img src="https://ghchart.rshah.org/b8860b/toilala" width="830" alt="contribution calendar for toilala">
 
 [portfolio](https://github.com/toilala/project-portfolio) · [lyrics extension](https://github.com/toilala/yt-lyrics-extension) · [wordpop](https://github.com/toilala/wordpop)
