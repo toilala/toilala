@@ -11,4 +11,4 @@ i make apps, websites, and small tools. mostly things i want to use myself.
 
 [yt-lyrics-extension](https://github.com/toilala/yt-lyrics-extension) puts the lyrics next to the video instead of in another tab.
 
-the rest of it is at [toilala.vercel.app](https://toilala.vercel.app).
+also a place to showcase it all which is still being built [toilala.vercel.app](https://toilala.vercel.app).
