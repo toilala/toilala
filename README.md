@@ -5,7 +5,7 @@
 
 i make apps, websites, and little browser tools. lately, a lot of music players.
 
-[oris.music](https://github.com/toilala/oris.music) is my android music player, built with kotlin + compose. [geet-music](https://github.com/toilala/geet-music) is the expo one.
+[oris.music](https://github.com/toilala/oris.music) is my android music player, built with kotlin + compose.
 
 <img src="https://ghchart.rshah.org/b8860b/toilala" width="830" alt="contribution calendar for toilala">
 
