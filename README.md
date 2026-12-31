@@ -5,12 +5,10 @@
 
 i make apps, websites, and small tools. mostly things i want to use myself.
 
-[oris.music](https://github.com/toilala/oris.music) is an android music player i've been building since november. kotlin and compose, no ads, no login. i ship a release for every fix, so there are a lot of them.
+[oris.music](https://github.com/toilala/oris.music) is an android music player. kotlin and compose, no ads, no login, and a release every time i fix something.
 
-[linkcheck](https://github.com/toilala/linkcheck) is a small java service i wrote: you give it a list of links, a pool of threads checks them, and the ones that fail retry on their own. the react page just watches the queue.
+[sudoku](https://github.com/toilala/sudoku) is a sudoku you can play in the browser. java makes the puzzles, react draws the board.
 
-[sudoku](https://github.com/toilala/sudoku) is a sudoku you can play in the browser. java generates the puzzles, solves them and gives hints you can check by hand, and react draws the board.
+[yt-lyrics-extension](https://github.com/toilala/yt-lyrics-extension) puts the lyrics next to the video instead of in another tab.
 
-<img src="https://ghchart.rshah.org/b8860b/toilala" width="830" alt="contribution calendar for toilala">
-
-[portfolio](https://github.com/toilala/project-portfolio) · [lyrics extension](https://github.com/toilala/yt-lyrics-extension) · [wordpop](https://github.com/toilala/wordpop)
+the rest of it is at [toilala.vercel.app](https://toilala.vercel.app).
