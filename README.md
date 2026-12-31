@@ -3,11 +3,11 @@
 <img src="assets/header-light.svg" width="830" alt="toilala pen signature">
 </picture>
 
-i make apps, websites, and little browser tools. lately, a lot of music players.
+i make apps, websites, and small tools. mostly things i want to use myself.
 
-[oris.music](https://github.com/toilala/oris.music) is my android music player, built with kotlin + compose.
+[oris.music](https://github.com/toilala/oris.music) is an android music player i've been building since november. kotlin and compose, no ads, no login. i ship a release for every fix, so there are a lot of them.
 
-music-library is a small java thing im learning on. https://github.com/toilala/music-library. it keeps a list of songs in a text file.
+[music-library](https://github.com/toilala/music-library) is the java i'm learning on. it keeps a list of songs in a text file, sorts it, and writes it back.
 
 <img src="https://ghchart.rshah.org/b8860b/toilala" width="830" alt="contribution calendar for toilala">
 
