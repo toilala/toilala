@@ -7,6 +7,8 @@ i make apps, websites, and small tools. mostly things i want to use myself.
 
 [oris.music](https://github.com/toilala/oris.music) is an android music player i've been building since november. kotlin and compose, no ads, no login. i ship a release for every fix, so there are a lot of them.
 
+[linkcheck](https://github.com/toilala/linkcheck) is a small java service i wrote: you give it a list of links, a pool of threads checks them, and the ones that fail retry on their own. the react page just watches the queue.
+
 <img src="https://ghchart.rshah.org/b8860b/toilala" width="830" alt="contribution calendar for toilala">
 
 [portfolio](https://github.com/toilala/project-portfolio) · [lyrics extension](https://github.com/toilala/yt-lyrics-extension) · [wordpop](https://github.com/toilala/wordpop)
