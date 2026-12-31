@@ -7,7 +7,7 @@ i make apps, websites, and little browser tools. lately, a lot of music players.
 
 [oris.music](https://github.com/toilala/oris.music) is my android music player, built with kotlin + compose.
 
-music-library is a small java thing im learning on. https://github.com/toilala/music-library
+music-library is a small java thing im learning on. https://github.com/toilala/music-library. it keeps a list of songs in a text file.
 
 <img src="https://ghchart.rshah.org/b8860b/toilala" width="830" alt="contribution calendar for toilala">
 
