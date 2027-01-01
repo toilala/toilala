@@ -9,6 +9,6 @@ i make apps, websites, and small tools. mostly things i want to use myself.
 
 [sudoku](https://github.com/toilala/sudoku) is a sudoku you can play in the browser. java makes the puzzles, react draws the board.
 
-[yt-lyrics-extension](https://github.com/toilala/yt-lyrics-extension) puts the lyrics next to the video instead of in another tab.
+[yt-lyrics-extension](https://github.com/toilala/yt-lyrics-extension) finds the lyrics itself and puts it next to the video.
 
 also a place to showcase it all which is still being built [toilala.vercel.app](https://toilala.vercel.app).
